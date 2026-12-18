@@ -1,0 +1,107 @@
+
+/* =================================
+   BASH.4YU — DESIGN FOUNDATION
+================================= */
+
+/* 1. BRAND COLOURS */
+
+:root {
+    --savannah-canvas: #FAF8F5;
+    --card-surface: #FFFFFF;
+    --border-sand: #E5E0D8;
+
+    --savanna-emerald: #0E7C66;
+    --savanna-emerald-dark: #095C4B;
+
+    --mpesa-green: #43B02A;
+    --mpesa-green-dark: #359120;
+
+    --sunset-amber: #F59E0B;
+
+    --deep-charcoal: #141C1A;
+    --muted-slate: #5C6B66;
+}
+
+
+/* 2. RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* 3. PAGE FOUNDATION */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--savannah-canvas);
+    color: var(--deep-charcoal);
+    line-height: 1.6;
+}
+
+
+/* 4. HEADINGS */
+
+h1, h2, h3 {
+    color: var(--deep-charcoal);
+    line-height: 1.15;
+    font-weight: 700;
+}
+
+
+/* 5. MAIN HEADLINE */
+
+h1 {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    letter-spacing: -2px;
+    max-width: 850px;
+    margin: 100px auto 30px;
+    text-align: center;
+}
+
+
+/* 6. GENERAL TEXT */
+
+p {
+    color: var(--muted-slate);
+    font-size: 1rem;
+}
+
+
+/* 7. LINKS */
+
+a {
+    color: var(--savanna-emerald);
+    text-decoration: none;
+}
+
+
+/* 8. BUTTON FOUNDATION */
+
+button {
+    border: none;
+    cursor: pointer;
+    font: inherit;
+}
+
+
+/* 9. SELECTION COLOUR */
+
+::selection {
+    background-color: var(--sunset-amber);
+    color: var(--deep-charcoal);
+}
+
+
+/* 10. RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    h1 {
+        letter-spacing: -1px;
+        margin: 80px 20px 25px;
+    }
+
+}

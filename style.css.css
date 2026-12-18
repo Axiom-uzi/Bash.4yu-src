@@ -1,0 +1,379 @@
+
+/* BRAND COLOURS */
+
+:root {
+    --savannah-canvas: #FAF8F5;
+    --card-surface: #FFFFFF;
+    --border-sand: #E5E0D8;
+
+    --savanna-emerald: #0E7C66;
+    --savanna-emerald-dark: #095C4B;
+
+    --mpesa-green: #43B02A;
+    --mpesa-green-dark: #359120;
+
+    --sunset-amber: #F59E0B;
+
+    --deep-charcoal: #141C1A;
+    --muted-slate: #5C6B66;
+
+    --page-width: 1200px;
+}
+
+
+/*RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--savannah-canvas);
+    color: var(--deep-charcoal);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: var(--savanna-emerald);
+    text-decoration: none;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font: inherit;
+}
+
+
+/* TYPOGRAPHY */
+
+h1, h2, h3 {
+    color: var(--deep-charcoal);
+    line-height: 1.15;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    letter-spacing: -2px;
+    max-width: 850px;
+    margin: 60px auto 30px;
+    text-align: center;
+}
+
+h2 {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+h3 {
+    font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+}
+
+p {
+    color: var(--muted-slate);
+    font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+}
+
+
+/*  PAGE FOUNDATION */
+
+section {
+    width: 100%;
+    padding: clamp(50px, 8vw, 100px) 5%;
+}
+
+.container {
+    width: min(100%, var(--page-width));
+    margin: 0 auto;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    width: 100%;
+    min-height: 80px;
+    padding: 15px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    background-color: var(--card-surface);
+    border-bottom: 1px solid var(--border-sand);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(12px, 2vw, 28px);
+
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 0.95rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    white-space: nowrap;
+}
+
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 60px 5%;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+.hero-image {
+    display: none;
+}
+
+/* HERO HEADINGS */
+
+.hero-headings {
+    text-align: center;
+}
+
+.hero-headings h1 {
+    margin: 30px auto 20px;
+    text-align: center;
+}
+
+.hero-headings h2,
+.hero-headings h3 {
+    text-align: center;
+}
+
+/* HERO DESCRIPTION */
+
+.hero-description {
+    width: 100%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.hero-description p {
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.primary-btn,
+.secondary-btn,
+.signup-btn,
+.login-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.primary-btn,
+.signup-btn {
+    background-color: var(--savanna-emerald);
+    color: white;
+}
+
+.secondary-btn,
+.login-btn {
+    border: 1px solid var(--savanna-emerald);
+    color: var(--savanna-emerald);
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 450px;
+}
+
+
+/*  RESPONSIVE DESIGN - TABLETS */
+
+@media (max-width: 1024px) {
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+    }
+
+    .nav-actions {
+        gap: 8px;
+    }
+
+    .hero {
+        padding: 60px 4%;
+    }
+
+}
+
+
+/* RESPONSIVE DESIGN - MOBILE */
+
+@media (max-width: 768px) {
+
+    /* NAVIGATION */
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+
+        padding-top: 15px;
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+    }
+
+    .nav-actions {
+        gap: 8px;
+    }
+
+    .nav-actions a {
+        padding: 9px 13px;
+        font-size: 0.85rem;
+    }
+
+
+    /* HEADINGS */
+
+    h1 {
+        letter-spacing: -1px;
+        margin: 30px auto 20px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        min-height: auto;
+        flex-direction: column;
+        padding: 60px 5%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+        max-width: 320px;
+    }
+
+}
+
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 12px 4%;
+    }
+
+    .logo {
+        font-size: 1.25rem;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 0.78rem;
+    }
+
+    .nav-actions a {
+        padding: 8px 10px;
+        font-size: 0.78rem;
+    }
+
+    .hero {
+        padding: 45px 5%;
+    }
+
+    .hero-label {
+        font-size: 0.72rem;
+    }
+
+}
